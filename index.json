@@ -12,5 +12,12 @@
     "version": "1.1.0",
     "device": "Amazfit Balance 3",
     "updated": "24/11/2026 13:41"
+  },
+  "apps/oneai-watch/amazfit-balance-3.zip": {
+    "name": "OneAI",
+    "type": "Mini Program",
+    "version": "1.0.1",
+    "device": "Amazfit Balance 3",
+    "updated": "22/12/2026 00:45"
   }
 }
