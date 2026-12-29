@@ -11,6 +11,8 @@ Gói cài đặt ứng dụng và mặt đồng hồ cho Zepp OS. Mỗi mã QR b
 
 ## Mặt đồng hồ
 
+[**Live Nature**](watchfaces/live-nature/beta-1.0.0/) · 10 cảnh thiên nhiên với chuyển động và màu giờ riêng, 9 ô tùy chỉnh, hỗ trợ VNStock. [Mở QR](watchfaces/live-nature/beta-1.0.0/amazfit-balance-3.png)
+
 [**10 Live Jungle face**](watchfaces/10-live-jungle-face/beta-1.0.0/) · 10 cảnh núi rừng động, 9 ô tùy chọn, hỗ trợ 2 mã qua VNStock 1.5. [Mở QR](watchfaces/10-live-jungle-face/beta-1.0.0/amazfit-balance-3.png)
 
 ## Cài đặt qua Zepp
