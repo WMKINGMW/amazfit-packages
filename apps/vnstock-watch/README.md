@@ -10,7 +10,7 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 
 ## Cài đặt và cập nhật
 
-**Bản mới nhất · <!-- vnstock -->1.5.0 Beta<!-- /vnstock -->** · [Tải gói ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) · [Mở riêng mã QR](amazfit-balance-3.png)
+**Bản mới nhất · <!-- vnstock -->1.6.0 Beta<!-- /vnstock -->** · [Tải gói ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) · [Mở riêng mã QR](amazfit-balance-3.png)
 
 <p align="center">
   <img src="amazfit-balance-3.png" width="235" alt="Quét bằng Zepp để cài bản VNStock mới nhất cho Amazfit Balance 3">
@@ -22,6 +22,10 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 4. Khi đồng bộ xong, mở **VNStock** trong danh sách ứng dụng trên đồng hồ.
 
 **Khi có bản mới**, quét lại cùng mã QR và cài trực tiếp lên bản đang dùng để hạn chế mất dữ liệu. Mã này luôn trỏ tới gói mới nhất, kể cả bản Beta. Các mã trong thư mục từng phiên bản chỉ cài đúng phiên bản đó.
+
+## Tự giữ sáng từ bản 1.6.0
+
+VNStock tự giữ màn hình sáng trong bảng giá, chi tiết mã, màn chọn giao diện và Live Jungle 1s, kể cả khi nhập mã và hạ tay. Không cần bật công tắc. Khi tạm dừng hoặc thoát, ứng dụng trả lại cài đặt màn hình của đồng hồ. Ví dụ, nếu đặt 8 giây thì mặt đồng hồ vẫn tắt sau 8 giây. Giữ sáng lâu tiêu hao pin nhanh hơn. [Chi tiết bản 1.6.0](beta-1.6.0/)
 
 ## Live Jungle 1s
 
