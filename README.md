@@ -6,8 +6,12 @@ Gói cài đặt ứng dụng và mặt đồng hồ cho Zepp OS. Mỗi mã QR b
 
 | Ứng dụng | Phiên bản | Quét bằng Zepp | Tải trực tiếp |
 | :--- | :--- | :---: | :---: |
-| **[VNStock](apps/vnstock-watch/)**<br>Theo dõi giá cổ phiếu Việt Nam và lãi lỗ danh mục | <!-- vnstock -->1.4.0 Beta<!-- /vnstock --> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="160" alt="QR cài VNStock mới nhất"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
+| **[VNStock](apps/vnstock-watch/)**<br>Theo dõi giá cổ phiếu Việt Nam và lãi lỗ danh mục | <!-- vnstock -->1.5.0 Beta<!-- /vnstock --> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="160" alt="QR cài VNStock mới nhất"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
 | **[Đọc Báo](apps/news-watch/)**<br>Đọc tin tức trên đồng hồ | 1.1.0 | <img src="apps/news-watch/amazfit-balance-3.png" width="160" alt="QR cài Đọc Báo"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/news-watch/amazfit-balance-3.zip) |
+
+## Mặt đồng hồ
+
+[**10 Live Jungle face**](watchfaces/10-live-jungle-face/beta-1.0.0/) · 10 cảnh núi rừng động, 9 ô tùy chọn, hỗ trợ 2 mã qua VNStock 1.5. [Mở QR](watchfaces/10-live-jungle-face/beta-1.0.0/amazfit-balance-3.png)
 
 ## Cài đặt qua Zepp
 

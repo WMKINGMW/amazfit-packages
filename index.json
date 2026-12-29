@@ -2,9 +2,9 @@
   "apps/vnstock-watch/amazfit-balance-3.zip": {
     "name": "VNStock",
     "type": "Mini Program",
-    "version": "1.4.0 Beta",
+    "version": "1.5.0 Beta",
     "device": "Amazfit Balance 3",
-    "updated": "28/12/2026 20:53"
+    "updated": "29/12/2026 06:14"
   },
   "apps/news-watch/amazfit-balance-3.zip": {
     "name": "Đọc Báo",

@@ -10,7 +10,7 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 
 ## Cài đặt và cập nhật
 
-**Bản mới nhất · <!-- vnstock -->1.4.0 Beta<!-- /vnstock -->** · [Tải gói ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) · [Mở riêng mã QR](amazfit-balance-3.png)
+**Bản mới nhất · <!-- vnstock -->1.5.0 Beta<!-- /vnstock -->** · [Tải gói ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) · [Mở riêng mã QR](amazfit-balance-3.png)
 
 <p align="center">
   <img src="amazfit-balance-3.png" width="235" alt="Quét bằng Zepp để cài bản VNStock mới nhất cho Amazfit Balance 3">
@@ -22,6 +22,10 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 4. Khi đồng bộ xong, mở **VNStock** trong danh sách ứng dụng trên đồng hồ.
 
 **Khi có bản mới**, quét lại cùng mã QR và cài trực tiếp lên bản đang dùng để hạn chế mất dữ liệu. Mã này luôn trỏ tới gói mới nhất, kể cả bản Beta. Các mã trong thư mục từng phiên bản chỉ cài đúng phiên bản đó.
+
+## Live Jungle 1s
+
+Từ 1.5, mở VNStock trên đồng hồ, kéo xuống cuối bảng giá, chọn **Live Jungle 1s** và nhập riêng 1–2 mã. Bảng này thử lấy giá mỗi giây khi đang mở. Trên [10 Live Jungle face](../../watchfaces/10-live-jungle-face/beta-1.0.0/), nhấn giữ một ô và chọn VNStock. Mặt đọc giá lưu, dấu * cho biết bản lưu quá 5 giây. Chạm ô để mở bảng trực tiếp.
 
 ## Thiết lập danh mục
 
