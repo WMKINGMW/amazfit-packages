@@ -4,16 +4,16 @@
 
 ![Mô phỏng Live Jungle](jungle.gif)
 
-[Xem video 10 mẫu](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/watchfaces/10-live-jungle-face/beta-1.0.0/jungle.mp4) · [Xem ảnh 10 mẫu](themes.png) · [Bảng 90 lựa chọn](Data.md)
+[Xem video 10 mẫu](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/watchfaces/10-live-jungle-face/beta-1.0.0/jungle.mp4) · [Xem ảnh 10 mẫu](themes.png) · [Bảng 92 lựa chọn](Data.md)
 
 ## Cài đặt
 
-Trong Zepp, chọn Balance 3 → Developer Mode → + → Scan. [Hướng dẫn bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Nếu dùng cổ phiếu, cập nhật VNStock 1.5 trực tiếp để hạn chế mất danh mục cũ. Gói mặt có ID riêng nên vẫn có thể giữ Summit Ten. Cả hai là bản thử nghiệm, gói preview ghi thời hạn 48 giờ.
+Trong Zepp, chọn Balance 3 → Developer Mode → + → Scan. [Hướng dẫn bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Nếu dùng cổ phiếu, cập nhật VNStock 1.6 trực tiếp để hạn chế mất danh mục cũ. Gói mặt có ID riêng nên vẫn có thể giữ Summit Ten. Cả hai là bản thử nghiệm, gói preview ghi thời hạn 48 giờ.
 
 | Mặt đồng hồ | Ứng dụng báo giá |
 |---|---|
-| <img src="amazfit-balance-3.png" width="250" alt="QR 10 Live Jungle face"> | <img src="../../../apps/vnstock-watch/beta-1.5.0/amazfit-balance-3.png" width="250" alt="QR VNStock 1.5.0"> |
-| [10 Live Jungle face 1.0](amazfit-balance-3.zip) | [VNStock 1.5](../../../apps/vnstock-watch/beta-1.5.0/amazfit-balance-3.zip) |
+| <img src="amazfit-balance-3.png" width="250" alt="QR 10 Live Jungle face"> | <img src="../../../apps/vnstock-watch/beta-1.6.0/amazfit-balance-3.png" width="250" alt="QR VNStock 1.6.0"> |
+| [10 Live Jungle face 1.1.0](amazfit-balance-3.zip) | [VNStock 1.6](../../../apps/vnstock-watch/beta-1.6.0/amazfit-balance-3.zip) |
 
 ## Dùng 1 hoặc 2 mã
 
@@ -30,3 +30,7 @@ Trong Zepp, chọn Balance 3 → Developer Mode → + → Scan. [Hướng dẫn 
 - Trên mặt đồng hồ, chỉ khi có ô cổ phiếu và màn hình đang mở, mặt đọc bản lưu từ VNStock mỗi giây. VNStock lưu sau khi nhận dữ liệu đầu tiên, mỗi 15 giây trong lúc mở bảng trực tiếp và khi thoát. Có thể bật **Cập nhật nền** trong VNStock để thử cập nhật theo phút trong khung giờ giao dịch các ngày trong tuần, tùy quyền và trạng thái màn hình.
 - [Zepp OS giới hạn dịch vụ nền](https://docs.zepp.com/docs/guides/framework/device/app-service/) nên không bảo đảm có dữ liệu mạng mới mỗi giây trên mặt. [Đọc tệp giữa ứng dụng và mặt](https://github.com/orgs/zepp-health/discussions/491) cũng phụ thuộc firmware. Tệp chia sẻ chỉ gồm mã, giá, tham chiếu, cờ giá ước tính và thời gian. Mặt không đọc số dư, số lượng hay giá vốn.
 - Đã biên dịch với Zeus cho ba mã thiết bị Balance 3 và kiểm tra trong mô phỏng. Chưa thử trên đồng hồ thật. Giá và chỉ số trong ảnh, video đều minh họa.
+
+## Heart · Lịch sử 12 giờ
+
+Nhấn giữ ô dữ liệu, chọn trang Heart (11). Realtime Pulse hiển thị đường nhịp tim 40–180 BPM theo phút. HR 12H hiển thị cột trung bình mỗi 30 phút. Chạm để phóng to, chạm lại để đóng. Số cạnh trái tim là lần đo gần nhất. Không có số đo thì không thêm mẫu.

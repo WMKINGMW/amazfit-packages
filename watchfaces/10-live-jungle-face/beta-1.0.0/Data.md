@@ -1,4 +1,4 @@
-# 10 Live Jungle face · 90 lựa chọn
+# 10 Live Jungle face · 92 lựa chọn
 
 ## 1 · VNStock
 
@@ -139,3 +139,7 @@
 | Set +1 d | Hoàng hôn ngày mai | hmSensor.WEATHER |
 | High +2 d | Nhiệt độ cao nhất ngày kia | hmSensor.WEATHER |
 | Low +2 d | Nhiệt độ thấp nhất ngày kia | hmSensor.WEATHER |
+
+## Heart · Lịch sử 12 giờ
+
+Nhấn giữ ô dữ liệu, chọn trang Heart (11). Realtime Pulse hiển thị đường nhịp tim 40–180 BPM theo phút. HR 12H hiển thị cột trung bình mỗi 30 phút. Chạm để phóng to, chạm lại để đóng. Số cạnh trái tim là lần đo gần nhất. Không có số đo thì không thêm mẫu.
