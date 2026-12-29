@@ -4,7 +4,7 @@
 
 ![Mô phỏng Live Jungle](jungle.gif)
 
-[Xem video 10 mẫu](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/watchfaces/10-live-jungle-face/beta-1.0.0/jungle.mp4) · [Xem ảnh 10 mẫu](themes.png) · [Bảng 92 lựa chọn](Data.md)
+[Xem video 10 mẫu](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/watchfaces/10-live-jungle-face/beta-1.0.0/jungle.mp4) · [Xem ảnh 10 mẫu](themes.png) · [Bảng 93 lựa chọn](Data.md)
 
 ## Cài đặt
 
@@ -13,7 +13,7 @@ Trong Zepp, chọn Balance 3 → Developer Mode → + → Scan. [Hướng dẫn 
 | Mặt đồng hồ | Ứng dụng báo giá |
 |---|---|
 | <img src="amazfit-balance-3.png" width="250" alt="QR 10 Live Jungle face"> | <img src="../../../apps/vnstock-watch/beta-1.6.0/amazfit-balance-3.png" width="250" alt="QR VNStock 1.6.0"> |
-| [10 Live Jungle face 1.1.0](amazfit-balance-3.zip) | [VNStock 1.6](../../../apps/vnstock-watch/beta-1.6.0/amazfit-balance-3.zip) |
+| [10 Live Jungle face 1.2.0](amazfit-balance-3.zip) | [VNStock 1.6](../../../apps/vnstock-watch/beta-1.6.0/amazfit-balance-3.zip) |
 
 ## Dùng 1 hoặc 2 mã
 
@@ -33,4 +33,4 @@ Trong Zepp, chọn Balance 3 → Developer Mode → + → Scan. [Hướng dẫn 
 
 ## Heart · Lịch sử 12 giờ
 
-Nhấn giữ ô dữ liệu, chọn trang Heart (11). Realtime Pulse hiển thị đường nhịp tim 40–180 BPM theo phút. HR 12H hiển thị cột trung bình mỗi 30 phút. Chạm để phóng to, chạm lại để đóng. Số cạnh trái tim là lần đo gần nhất. Không có số đo thì không thêm mẫu.
+Nhấn giữ ô dữ liệu, chọn trang Heart (11). Chọn **Pulse 60M** (ô đầu) hoặc **Pulse 12H** (ô thứ hai). Cả hai vẽ đường 40–180 BPM theo phút, ngắt khi thiếu mẫu. Chạm để xem 12 giờ. BPM trên tiêu đề lấy số đo gần nhất của cảm biến. HR 12H hiển thị cột trung bình mỗi 30 phút. Chạm để phóng to, chạm lại để đóng. Số cạnh trái tim là lần đo gần nhất. Không có số đo thì không thêm mẫu.

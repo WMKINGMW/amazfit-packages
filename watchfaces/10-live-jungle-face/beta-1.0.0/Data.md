@@ -1,4 +1,4 @@
-# 10 Live Jungle face · 92 lựa chọn
+# 10 Live Jungle face · 93 lựa chọn
 
 ## 1 · VNStock
 
@@ -142,4 +142,4 @@
 
 ## Heart · Lịch sử 12 giờ
 
-Nhấn giữ ô dữ liệu, chọn trang Heart (11). Realtime Pulse hiển thị đường nhịp tim 40–180 BPM theo phút. HR 12H hiển thị cột trung bình mỗi 30 phút. Chạm để phóng to, chạm lại để đóng. Số cạnh trái tim là lần đo gần nhất. Không có số đo thì không thêm mẫu.
+Nhấn giữ ô dữ liệu, chọn trang Heart (11). Chọn **Pulse 60M** (ô đầu) hoặc **Pulse 12H** (ô thứ hai). Cả hai vẽ đường 40–180 BPM theo phút, ngắt khi thiếu mẫu. Chạm để xem 12 giờ. BPM trên tiêu đề lấy số đo gần nhất của cảm biến. HR 12H hiển thị cột trung bình mỗi 30 phút. Chạm để phóng to, chạm lại để đóng. Số cạnh trái tim là lần đo gần nhất. Không có số đo thì không thêm mẫu.
