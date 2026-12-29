@@ -1,0 +1,48 @@
+# VNStock cho Amazfit Balance 3
+
+Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong phiên và kiểm tra lãi lỗ danh mục ngay trên cổ tay. Bạn quản lý danh sách và giá vốn trong Zepp trên điện thoại.
+
+**Zepp OS Mini Program** · [Cài đặt](#cài-đặt-và-cập-nhật) · [Thiết lập danh mục](#thiết-lập-danh-mục) · [Xem 20 giao diện (PDF)](docs/giao-dien-1.4.0.pdf)
+
+<p align="center">
+  <img src="docs/carbon-cam.png" width="680" alt="Giao diện Carbon cam với tổng giá trị danh mục, biểu đồ 20 phiên và màn hình chi tiết cổ phiếu FPT. Số liệu minh họa.">
+</p>
+
+## Cài đặt và cập nhật
+
+**Bản mới nhất · <!-- vnstock -->1.4.0 Beta<!-- /vnstock -->** · [Tải gói ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) · [Mở riêng mã QR](amazfit-balance-3.png)
+
+<p align="center">
+  <img src="amazfit-balance-3.png" width="235" alt="Quét bằng Zepp để cài bản VNStock mới nhất cho Amazfit Balance 3">
+</p>
+
+1. Mở mã QR trên một màn hình khác. Trên điện thoại, kiểm tra xem Zepp đã kết nối với **Amazfit Balance 3** chưa.
+2. **Lần đầu cài đặt**, vào **Hồ sơ → Cài đặt → Giới thiệu** và chạm liên tiếp 7 lần vào biểu tượng Zepp để bật [Chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/).
+3. Quay lại **Hồ sơ**, chọn **Amazfit Balance 3 → Chế độ nhà phát triển → + → Quét**. Dùng trình quét của Zepp để quét mã trên và xác nhận cài đặt.
+4. Khi đồng bộ xong, mở **VNStock** trong danh sách ứng dụng trên đồng hồ.
+
+**Khi có bản mới**, quét lại cùng mã QR và cài trực tiếp lên bản đang dùng để hạn chế mất dữ liệu. Mã này luôn trỏ tới gói mới nhất, kể cả bản Beta. Các mã trong thư mục từng phiên bản chỉ cài đúng phiên bản đó.
+
+## Thiết lập danh mục
+
+Trong Zepp trên điện thoại, mở phần cài đặt của **VNStock**.
+
+| Thao tác | Cách thực hiện |
+| --- | --- |
+| Thêm mã | Nhập một hoặc nhiều mã vào **+ Thêm mã theo dõi**, ví dụ `FPT, VNM, HPG`. |
+| Ghim và sắp xếp | Chọn **••• → Ghim** để đưa mã lên đầu. Giữ **☰** rồi kéo để đổi thứ tự. |
+| Ghi nhận giao dịch mua | Chọn **+ Mua**, nhập mã, số cổ phiếu và giá mua bằng đồng, sau đó chọn **Lưu mua**. |
+| Điều chỉnh số dư | Chọn **••• → Sửa vốn** để thay tổng số cổ phiếu và giá vốn bình quân. |
+
+Ví dụ, nếu mua 100 cổ phiếu với giá 85.000 đồng mỗi cổ phiếu, nhập `100` và `85000`. VNStock ghi nhận vốn 8.500.000 đồng. Thao tác **Mua** chỉ cập nhật sổ theo dõi cá nhân, không gửi lệnh giao dịch.
+
+## Đọc bảng giá trên đồng hồ
+
+- **Giá và biến động** — Bảng giá dùng đơn vị nghìn đồng. Mức `85,00` tương ứng 85.000 đồng mỗi cổ phiếu. Phần trăm tăng giảm được tính so với giá tham chiếu.
+- **Lãi lỗ** — VNStock so sánh giá trị hiện tại với giá vốn đã nhập, chưa tính phí và thuế. Chạm vào một mã để xem chi tiết.
+- **Biểu đồ danh mục** — Ứng dụng dùng số cổ phiếu đang nắm giữ để tính giá trị danh mục qua các phiên có đủ dữ liệu. Biểu đồ không phản ánh lịch sử mua bán.
+- **Giao diện** — Chọn **Giao diện** ở trang chủ hoặc **Đổi giao diện** cuối bảng giá để chọn mẫu 01–20. Lựa chọn này chỉ thay đổi cách hiển thị trong VNStock.
+
+### Khi giá chưa cập nhật
+
+Khi bảng giá đang mở, VNStock thử lấy giá mỗi giây. Độ trễ thực tế phụ thuộc vào nguồn dữ liệu, mạng, Zepp và Bluetooth. Nếu thấy **Bản lưu**, đồng hồ đang hiển thị dữ liệu từ lần đồng bộ trước. Kiểm tra thời gian hiển thị, kết nối điện thoại và mở lại Zepp để đồng bộ.
