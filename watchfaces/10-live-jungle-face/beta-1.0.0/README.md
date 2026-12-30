@@ -1,4 +1,6 @@
-# 10 Live Jungle face · Balance 3
+# Live Jungle 1.2.0 · Balance 3
+
+[Danh sách mặt đồng hồ](../../) · [Trang Live Jungle](../) · [Mini app Jungle Stock](../../../apps/jungle-stock/)
 
 10 giao diện Summit Ten trong một gói mặt đồng hồ riêng. Nền 480 × 480 của từng giao diện được giữ nguyên. Dải rừng có ba lớp thông lay theo gió, chim bay ngang đỉnh núi và đốm sáng giữa tán cây. Chuyển động lặp 5 giây, 12 khung hình/giây. Khi mở menu hoặc tạm dừng mặt, mã xử lý yêu cầu dừng hoạt ảnh. AOD chỉ hiện giờ và phút. Hoạt ảnh và đọc dữ liệu có thể tăng mức tiêu thụ pin.
 
@@ -8,12 +10,12 @@
 
 ## Cài đặt
 
-Trong Zepp, chọn Balance 3 → Developer Mode → + → Scan. [Hướng dẫn bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Nếu dùng cổ phiếu, cập nhật VNStock 1.6 trực tiếp để hạn chế mất danh mục cũ. Gói mặt có ID riêng nên vẫn có thể giữ Summit Ten. Cả hai là bản thử nghiệm, gói preview ghi thời hạn 48 giờ.
+Trong Zepp, chọn Balance 3 → Developer Mode → + → Scan. [Hướng dẫn bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Nếu dùng cổ phiếu, cập nhật VNStock trực tiếp để hạn chế mất danh mục cũ. Gói mặt có ID riêng nên vẫn có thể giữ Summit Ten. Cả hai là bản thử nghiệm, gói preview ghi thời hạn 48 giờ.
 
 | Mặt đồng hồ | Ứng dụng báo giá |
 |---|---|
-| <img src="amazfit-balance-3.png" width="250" alt="QR 10 Live Jungle face"> | <img src="../../../apps/vnstock-watch/beta-1.6.0/amazfit-balance-3.png" width="250" alt="QR VNStock 1.6.0"> |
-| [10 Live Jungle face 1.2.0](amazfit-balance-3.zip) | [VNStock 1.6](../../../apps/vnstock-watch/beta-1.6.0/amazfit-balance-3.zip) |
+| <img src="amazfit-balance-3.png" width="250" alt="QR 10 Live Jungle face"> | <img src="../../../apps/vnstock-watch/amazfit-balance-3.png" width="250" alt="QR VNStock mới nhất"> |
+| [10 Live Jungle face 1.2.0](amazfit-balance-3.zip) | [VNStock](../../../apps/vnstock-watch/amazfit-balance-3.zip) |
 
 ## Dùng 1 hoặc 2 mã
 

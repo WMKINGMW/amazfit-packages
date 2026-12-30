@@ -1,28 +1,31 @@
-# Amazfit Packages
+# Amazfit Balance 3
 
-Gói cài đặt ứng dụng và mặt đồng hồ cho Zepp OS. Mỗi mã QR bên dưới dành cho **Amazfit Balance 3**.
+**[Ứng dụng](apps/)** · **[Mặt đồng hồ](watchfaces/)** · [Cách cài qua Zepp](#cài-qua-zepp)
 
 ## Ứng dụng
 
-| Ứng dụng | Phiên bản | Quét bằng Zepp | Tải trực tiếp |
-| :--- | :--- | :---: | :---: |
-| **[VNStock](apps/vnstock-watch/)**<br>Theo dõi giá cổ phiếu Việt Nam và lãi lỗ danh mục.<br>[Giảm tải khi mở lâu, vẫn lấy giá mỗi giây](apps/vnstock-watch/beta-1.9.2/) | <!-- vnstock -->1.9.2 Beta<!-- /vnstock --> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="160" alt="QR cài VNStock mới nhất"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
-| **[Đọc Báo](apps/news-watch/)**<br>Đọc tin tức trên đồng hồ | 1.1.0 | <img src="apps/news-watch/amazfit-balance-3.png" width="160" alt="QR cài Đọc Báo"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/news-watch/amazfit-balance-3.zip) |
+| [Jungle Stock](apps/jungle-stock/) | [VNStock](apps/vnstock-watch/) |
+| :---: | :---: |
+| 2.0.0 Beta · Đồng hồ và báo giá trong 9 ô | <!-- vnstock -->1.9.2 Beta<!-- /vnstock --> · Bảng giá và lãi lỗ danh mục |
+| <img src="apps/jungle-stock/amazfit-balance-3.png" width="196" alt="QR Jungle Stock"> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="196" alt="QR VNStock"> |
+| [Mở QR](apps/jungle-stock/amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip) | [Mở QR](apps/vnstock-watch/amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
+
+[Xem tất cả ứng dụng, gồm Đọc Báo và OneAI](apps/)
 
 ## Mặt đồng hồ
 
-[**Live Surreal**](watchfaces/live-surreal/beta-1.0.0/) · 16 cảnh động, 9 ô với 91 lựa chọn, biểu đồ nhịp tim 12 giờ và VNStock. [Mở QR](watchfaces/live-surreal/beta-1.0.0/amazfit-balance-3.png) · [Xem 16 mẫu](watchfaces/live-surreal/beta-1.0.0/surreal.gif)
+| Nhóm | Bộ mặt |
+| --- | --- |
+| Cảnh động | [Live Jungle](watchfaces/10-live-jungle-face/) · [Live Surreal](watchfaces/live-surreal/) · [Live Nature](watchfaces/live-nature/) · [Live Nature 2](watchfaces/live-nature-2/) |
+| Mặt tĩnh và dữ liệu | [Summit Ten](watchfaces/summit-ten/) · [VN Pulse](watchfaces/vn-pulse/) |
 
-[**Live Nature 2**](watchfaces/live-nature-2/beta-1.0.0/) · 10 cảnh động từ cực quang đến mạch nước phun, giờ chuyển màu theo cảnh, 9 ô với 90 lựa chọn. [Mở QR](watchfaces/live-nature-2/beta-1.0.0/amazfit-balance-3.png)
+[**Xem ảnh và QR của cả 6 bộ mặt**](watchfaces/)
 
-[**Live Nature**](watchfaces/live-nature/beta-1.0.0/) · 10 cảnh thiên nhiên với chuyển động và màu giờ riêng, 9 ô tùy chỉnh, hỗ trợ VNStock. [Mở QR](watchfaces/live-nature/beta-1.0.0/amazfit-balance-3.png)
+Muốn chọn mã trực tiếp trên từng ô và nhận giá mỗi giây khi đang xem, hãy mở [Jungle Stock](apps/jungle-stock/). Muốn đặt cảnh rừng làm mặt mặc định, hãy cài [Live Jungle](watchfaces/10-live-jungle-face/).
 
-[**10 Live Jungle face**](watchfaces/10-live-jungle-face/beta-1.0.0/) · 10 cảnh núi rừng động, 9 ô tùy chọn, hỗ trợ 2 mã qua VNStock 1.5. [Mở QR](watchfaces/10-live-jungle-face/beta-1.0.0/amazfit-balance-3.png)
+## Cài qua Zepp
 
-## Cài đặt qua Zepp
+1. Kết nối Balance 3 với điện thoại. Trong **Zepp → Hồ sơ → Cài đặt → Giới thiệu**, chạm 7 lần vào biểu tượng Zepp để bật [Chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/).
+2. Mở QR trên màn hình khác. Chọn **Balance 3 → Chế độ nhà phát triển → + → Quét** trong Zepp và xác nhận cài đặt.
 
-1. Kết nối đồng hồ với ứng dụng **Zepp** trên điện thoại.
-2. Nếu chưa bật [Chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/), vào **Hồ sơ → Cài đặt → Giới thiệu** và chạm liên tiếp 7 lần vào biểu tượng Zepp.
-3. Vào **Hồ sơ → Amazfit Balance 3 → Chế độ nhà phát triển → + → Quét**. Quét mã của ứng dụng cần cài và xác nhận trên điện thoại.
-
-[Xem hướng dẫn VNStock](apps/vnstock-watch/) · [Duyệt các mặt đồng hồ](watchfaces/)
+Gói thử nghiệm có thời hạn 48 giờ từ lúc đóng gói. QR vẫn có thể mở được khi gói đã quá hạn.
