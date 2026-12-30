@@ -2,13 +2,15 @@
 
 Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong phiên và kiểm tra lãi lỗ danh mục ngay trên cổ tay. Bạn quản lý danh sách và giá vốn trong Zepp trên điện thoại.
 
-**Zepp OS Mini Program** · [Cài đặt](#cài-đặt-và-cập-nhật) · [Chỉnh độ sáng](#chỉnh-độ-sáng-bằng-hai-nút-bên-trái) · [Thiết lập danh mục](#thiết-lập-danh-mục) · [Xem 20 giao diện (PDF)](beta-1.8.2/giao-dien-1.8.2.pdf)
+**Zepp OS Mini Program** · [Cài đặt](#cài-đặt-và-cập-nhật) · [Chỉnh độ sáng](#chỉnh-độ-sáng-bằng-hai-nút-bên-trái) · [Thiết lập danh mục](#thiết-lập-danh-mục) · [Xem 20 giao diện (PDF)](beta-1.9.0/giao-dien-1.9.0.pdf)
 
 <p align="center">
-  <img src="beta-1.8.2/nhip-thi-truong.png" width="680" alt="Giao diện Nhịp thị trường với tổng giá trị danh mục, biểu đồ 20 phiên và màn hình chi tiết cổ phiếu FPT. Số liệu minh họa.">
+  <img src="beta-1.9.0/buong-lai.png" width="680" alt="Giao diện Buồng lái với tổng giá trị danh mục, biểu đồ 20 phiên và màn hình chi tiết cổ phiếu FPT. Số liệu minh họa.">
 </p>
 
-**[Bản 1.8.2 Beta](beta-1.8.2/)** làm mịn ba vòng điểm ở mẫu 12 và 17. Khi cuộn bảng giá, bạn có thể xem mã và điểm ở bên trái, giá và biến động ở bên phải. Phần giữa mỗi dòng được chừa trống để tránh biểu tượng nổi che số.
+**[VNStock 1.9.0 Beta](beta-1.9.0/)** hiển thị điểm và nhận định ở giữa từng dòng bảng giá trên cả 20 giao diện. Mở chi tiết mã để xem đánh giá ngay dưới dòng biến động giá. Ở **18 Buồng lái**, hai mã đầu danh sách nằm cạnh nhau dưới biểu đồ, mỗi ô có điểm và nhãn riêng.
+
+[Xem bảng giá và trang chi tiết](beta-1.9.0/bang-gia.png) · [Cách đọc năm mức điểm](beta-1.9.0/#cách-đọc-nhãn)
 
 ## Cài đặt và cập nhật
 
@@ -35,7 +37,7 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 
 Ví dụ, chọn **5%** rồi thoát về mặt đồng hồ. Đồng hồ trở lại độ sáng và chế độ tự động trước đó. Mở lại VNStock, ứng dụng tự dùng **5%**. Bấm UP một lần sẽ lên **10%** và lưu ngay mức mới. Nếu trước đó xoay núm đã làm thay đổi mức lưu, hãy bấm nút trái để chọn lại độ sáng mong muốn.
 
-[Cách kiểm tra núm xoay](beta-1.8.1/#kiểm-tra-nhanh-trên-đồng-hồ) · [Tải bản 1.8.2](beta-1.8.2/)
+[Cách kiểm tra núm xoay](beta-1.8.1/#kiểm-tra-nhanh-trên-đồng-hồ) · [Tải bản 1.9.0](beta-1.9.0/)
 
 ## Tự giữ sáng từ bản 1.6.0
 
