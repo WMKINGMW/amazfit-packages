@@ -4,15 +4,15 @@
 
 Mở ứng dụng để xem giờ, nhịp tim và giá cổ phiếu trên cùng một màn hình. Chọn một trong **10 cảnh rừng động** và tùy chỉnh **9 ô dữ liệu**. Jungle Stock đã tích hợp VNStock và có thể cài song song với ứng dụng VNStock riêng.
 
-![Mô phỏng ô 1D, ẩn tiền và đồ thị pin 24 giờ](beta-2.3.0/preview.png)
+![Mô phỏng mục Tổng danh mục và bảng điểm](beta-2.3.1/preview.png)
 
 ## Cài đặt
 
-**[2.3.0 Beta](beta-2.3.0/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
+**[2.3.1 Beta](beta-2.3.1/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
 
 <img src="amazfit-balance-3.png" width="256" alt="Quét trong Zepp để cài Jungle Stock cho Balance 3">
 
-[Xem các thay đổi và hạn cài đặt của 2.3.0](beta-2.3.0/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
+[Xem các thay đổi và hạn cài đặt của 2.3.1](beta-2.3.1/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.3.0](beta-2.3.0/) · [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
 
 Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Quét**. [Cách bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Mở Jungle Stock từ danh sách ứng dụng trên đồng hồ. Danh mục và cấu hình của VNStock cũ được lưu riêng.
 
@@ -23,7 +23,8 @@ Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Qué
 | Giữ hoặc chạm đúp một ô | Chọn **VNStock** ở góc trên trái trang 1 hoặc chọn dữ liệu khác |
 | Chọn **VNStock → Mã · Giá · %** | Chọn một mã từ danh sách hoặc bấm **+ Nhập mã**. Dòng cuối hiển thị % so với giá tham chiếu |
 | Chọn **VNStock → Tổng danh mục** | Xem giá trị hiện tại, % lãi/lỗ và tiền lãi/lỗ của các cổ phiếu đang giữ |
-| Chạm ô tổng | Đổi giữa so với giá vốn và **1D** so với tham chiếu của lượng cổ phiếu đang giữ |
+| Chạm ô tổng | Mở trang tổng vốn và thị giá. Vuốt lên để xem danh sách, điểm và đánh giá từng mã |
+| Chạm dòng Tổng hoặc 1D trong danh mục | Chọn lãi/lỗ theo vốn hoặc biến động theo giá tham chiếu cho ô ngoài mặt |
 | Chạm nhanh ba lần vào ô tổng | Ẩn hoặc hiện tiền trên đồng hồ, vẫn thấy phần trăm |
 | Chạm pin | Xem biểu đồ 24 giờ, mức hao mỗi giờ và thời điểm dự kiến hết pin |
 | Nhấn Back hoặc Home ở mặt chính | Nhấn lại cùng phím trong 1,5 giây để thoát nếu Zepp chuyển sự kiện vào app |
@@ -60,6 +61,7 @@ Trong cài đặt **Jungle Stock**, mỗi dòng hiển thị mã, số cổ phi�
 
 ## Dữ liệu và pin
 
+- Trang chi tiết có thể hiện **Bản lưu** trong lúc chờ giá. Nếu VPS không trả được giá, trang danh mục và chi tiết sẽ thử lấy giá **Đóng cửa** kèm ngày từ VNDirect. Dữ liệu dự phòng không dùng để phát cảnh báo hoặc tính điểm mới. Điểm và nhãn đánh giá do mô hình tự động tính, chỉ để tham khảo.
 - Giá cổ phiếu tính theo nghìn đồng. **M** là triệu đồng trong ô tổng. Xanh là lãi, đỏ là lỗ. Dấu `~` báo tổng có dùng giá tham chiếu. Khi thiếu giá, ứng dụng tránh cộng một phần danh mục.
 - **TC** là giá tham chiếu. Dấu `*` báo chưa đồng bộ hoặc lần nhận gần nhất đã quá 5 giây. Giờ nhận là lúc đồng hồ nhận gói dữ liệu.
 - Khi đang xem giá hoặc có cảnh báo, ứng dụng hỏi giá mỗi giây trong hai khung 09:00–11:30 và 13:00–15:00 giờ Việt Nam từ thứ Hai đến thứ Sáu. Nhịp lấy giá giảm xuống mỗi phút lúc nghỉ trưa, mỗi 15 phút ngoài phiên và dừng tự lặp vào cuối tuần. Lịch chưa loại trừ ngày lễ. Ứng dụng gộp các mã trùng, chờ lượt trước kết thúc và giãn nhịp khi mất mạng.
