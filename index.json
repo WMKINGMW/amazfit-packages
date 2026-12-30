@@ -2,9 +2,9 @@
   "apps/jungle-stock/amazfit-balance-3.zip": {
     "name": "Jungle Stock",
     "type": "Mini Program",
-    "version": "2.2.0 Beta",
+    "version": "2.3.0 Beta",
     "device": "Amazfit Balance 3",
-    "updated": "30/12/2026 17:29"
+    "updated": "30/12/2026 19:08"
   },
   "apps/vnstock-watch/amazfit-balance-3.zip": {
     "name": "VNStock",

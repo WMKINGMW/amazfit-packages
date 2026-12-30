@@ -6,7 +6,7 @@
 
 | [Jungle Stock](apps/jungle-stock/) | [VNStock](apps/vnstock-watch/) |
 | :---: | :---: |
-| [2.2.0 Beta](apps/jungle-stock/beta-2.2.0/) · Giá cổ phiếu, nhịp tim và thời lượng pin | <!-- vnstock -->1.9.2 Beta<!-- /vnstock --> · Bảng giá và lãi lỗ danh mục |
+| [2.3.0 Beta](apps/jungle-stock/beta-2.3.0/) · Cảnh báo giá, lãi/lỗ 1D và biểu đồ pin | <!-- vnstock -->1.9.2 Beta<!-- /vnstock --> · Bảng giá và lãi lỗ danh mục |
 | <img src="apps/jungle-stock/amazfit-balance-3.png" width="196" alt="QR Jungle Stock"> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="196" alt="QR VNStock"> |
 | [Mở QR](apps/jungle-stock/amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip) | [Mở QR](apps/vnstock-watch/amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
 
@@ -21,7 +21,7 @@
 
 [**Xem ảnh và QR của cả 6 bộ mặt**](watchfaces/)
 
-Muốn chọn mã trực tiếp trên từng ô và nhận giá mỗi giây khi đang xem, hãy mở [Jungle Stock](apps/jungle-stock/). Muốn đặt cảnh rừng làm mặt mặc định, hãy cài [Live Jungle](watchfaces/10-live-jungle-face/).
+Muốn chọn mã trực tiếp trên từng ô và nhận giá mỗi giây trong phiên khi đang xem, hãy mở [Jungle Stock](apps/jungle-stock/). Muốn đặt cảnh rừng làm mặt mặc định, hãy cài [Live Jungle](watchfaces/10-live-jungle-face/).
 
 ## Cài qua Zepp
 
