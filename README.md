@@ -6,7 +6,7 @@
 
 | [Jungle Stock](apps/jungle-stock/) | [VNStock](apps/vnstock-watch/) |
 | :---: | :---: |
-| 2.0.0 Beta · Đồng hồ và báo giá trong 9 ô | <!-- vnstock -->1.9.2 Beta<!-- /vnstock --> · Bảng giá và lãi lỗ danh mục |
+| [2.1.0 Beta](apps/jungle-stock/beta-2.1.0/) · Giá, % và tổng danh mục | <!-- vnstock -->1.9.2 Beta<!-- /vnstock --> · Bảng giá và lãi lỗ danh mục |
 | <img src="apps/jungle-stock/amazfit-balance-3.png" width="196" alt="QR Jungle Stock"> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="196" alt="QR VNStock"> |
 | [Mở QR](apps/jungle-stock/amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip) | [Mở QR](apps/vnstock-watch/amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
 
