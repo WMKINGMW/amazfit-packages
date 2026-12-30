@@ -6,7 +6,7 @@ Gói cài đặt ứng dụng và mặt đồng hồ cho Zepp OS. Mỗi mã QR b
 
 | Ứng dụng | Phiên bản | Quét bằng Zepp | Tải trực tiếp |
 | :--- | :--- | :---: | :---: |
-| **[VNStock](apps/vnstock-watch/)**<br>Theo dõi giá cổ phiếu Việt Nam và lãi lỗ danh mục.<br>[Đánh giá nhanh trên 20 giao diện và mẫu 18 hai cột](apps/vnstock-watch/beta-1.9.0/) | <!-- vnstock -->1.9.0 Beta<!-- /vnstock --> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="160" alt="QR cài VNStock mới nhất"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
+| **[VNStock](apps/vnstock-watch/)**<br>Theo dõi giá cổ phiếu Việt Nam và lãi lỗ danh mục.<br>[Giảm tải khi mở lâu, vẫn lấy giá mỗi giây](apps/vnstock-watch/beta-1.9.2/) | <!-- vnstock -->1.9.0 Beta<!-- /vnstock --> | <img src="apps/vnstock-watch/amazfit-balance-3.png" width="160" alt="QR cài VNStock mới nhất"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
 | **[Đọc Báo](apps/news-watch/)**<br>Đọc tin tức trên đồng hồ | 1.1.0 | <img src="apps/news-watch/amazfit-balance-3.png" width="160" alt="QR cài Đọc Báo"> | [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/news-watch/amazfit-balance-3.zip) |
 
 ## Mặt đồng hồ

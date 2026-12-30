@@ -8,7 +8,9 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
   <img src="beta-1.9.0/buong-lai.png" width="680" alt="Giao diện Buồng lái với tổng giá trị danh mục, biểu đồ 20 phiên và màn hình chi tiết cổ phiếu FPT. Số liệu minh họa.">
 </p>
 
-**[VNStock 1.9.0 Beta](beta-1.9.0/)** hiển thị điểm và nhận định ở giữa từng dòng bảng giá trên cả 20 giao diện. Mở chi tiết mã để xem đánh giá ngay dưới dòng biến động giá. Ở **18 Buồng lái**, hai mã đầu danh sách nằm cạnh nhau dưới biểu đồ, mỗi ô có điểm và nhãn riêng.
+**[VNStock 1.9.2 Beta](beta-1.9.2/)** giảm ghi bộ nhớ khi giá đứng yên và giữ mức sáng đã chọn. Bảng giá vẫn yêu cầu dữ liệu mỗi giây khi kết nối bình thường.
+
+Ứng dụng hiển thị điểm và nhận định ở giữa từng dòng bảng giá trên cả 20 giao diện. Mở chi tiết mã để xem đánh giá ngay dưới dòng biến động giá. Ở **18 Buồng lái**, hai mã đầu danh sách nằm cạnh nhau dưới biểu đồ, mỗi ô có điểm và nhãn riêng.
 
 [Xem bảng giá và trang chi tiết](beta-1.9.0/bang-gia.png) · [Cách đọc năm mức điểm](beta-1.9.0/#cách-đọc-nhãn)
 
@@ -37,7 +39,7 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 
 Ví dụ, chọn **5%** rồi thoát về mặt đồng hồ. Đồng hồ trở lại độ sáng và chế độ tự động trước đó. Mở lại VNStock, ứng dụng tự dùng **5%**. Bấm UP một lần sẽ lên **10%** và lưu ngay mức mới. Nếu trước đó xoay núm đã làm thay đổi mức lưu, hãy bấm nút trái để chọn lại độ sáng mong muốn.
 
-[Cách kiểm tra núm xoay](beta-1.8.1/#kiểm-tra-nhanh-trên-đồng-hồ) · [Tải bản 1.9.0](beta-1.9.0/)
+[Cách kiểm tra núm xoay](beta-1.8.1/#kiểm-tra-nhanh-trên-đồng-hồ) · [Tải bản 1.9.2](beta-1.9.2/)
 
 ## Tự giữ sáng từ bản 1.6.0
 
