@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071914">
+<title>Jungle Stock · Cảnh báo riêng</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#173e33,#071914 560px);min-height:100vh;color:#f4fff4;font:16px/1.45 system-ui,sans-serif}
+main{max-width:570px;margin:auto;padding:26px 16px 54px}
+header,.line,.pair{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header{margin:0 2px 32px}header b{font-size:21px;letter-spacing:-.7px}header span{color:#b9fa79;font-size:12px;letter-spacing:1px}
+h1{font-size:32px;letter-spacing:-1.2px;margin:3px 0}h2{margin:0;font-size:18px}p,.muted,small{color:#abc8bc;font-size:14px;margin:7px 0}article{border-radius:22px;padding:18px;background:#102b23;border:1px solid #275242;margin-top:15px}
+button,input{font:inherit;border:0;border-radius:12px;padding:12px 13px;min-height:43px}
+button{font-weight:650;color:#0d2116;background:#bcfa7a;cursor:pointer}button.alt{background:#21493e;color:#dbf7ea;font-size:14px}
+button:disabled{opacity:.6}input{min-width:0;background:#071b15;color:white;width:100%;margin:5px 0 12px;border:1px solid #396450}
+label{font-size:14px;color:#bed3c9;display:block;flex:1;min-width:0}
+#status{color:#bcfa7a}#note{position:sticky;top:8px;background:#bcfa7a;color:#0d2116;border-radius:14px;padding:12px;font-size:15px;z-index:2}#note:empty{display:none}
+.row{padding:14px 0;border-top:1px solid #2e4b40;margin-top:12px}#save{width:100%}form{margin-top:14px}#total{font-size:14px;color:#bcfa7a}
+summary{cursor:pointer}details{margin-top:18px;color:#d9ece1}
+</style>
+<main>
+<header><b>Jungle Stock</b><span>TELEGRAM · RIÊNG</span></header>
+<div id="note" role="status"></div>
+<h1>Cảnh báo giá</h1>
+<div id="status">Đang kết nối…</div><p id="time"></p>
+<article>
+<div class="line"><h2>Đang theo dõi</h2><span id="total"></span></div><div id="list"></div>
+<div class="line"><button class="alt" id="reload">Làm mới</button><button class="alt" id="test">Gửi thử Telegram</button></div>
+</article>
+<article>
+<h2>Thêm cảnh báo ngay</h2><p>Giá bằng đồng mỗi cổ phiếu. Có thể bỏ trống một ngưỡng.</p>
+<form id="form">
+<label>Mã cổ phiếu<input id="symbol" maxlength="5" pattern="[a-zA-Z0-9]{3,5}" placeholder="VCB" autocapitalize="characters" required></label>
+<div class="pair"><label>Giá ≤<input id="lo" type="number" min="1" max="1000000000" inputmode="numeric" placeholder="43000"></label>
+<label>Giá ≥<input id="hi" type="number" min="1" max="1000000000" inputmode="numeric" placeholder="45200"></label></div>
+<button id="save">Lưu trên máy chủ</button>
+</form>
+<p>Ngưỡng thêm ở đây được quản lý riêng. Mã đã đồng bộ từ Zepp được ưu tiên.</p>
+</article>
+<article>
+<h2>Kết nối với Zepp</h2>
+<p>Trong cài đặt Jungle Stock, chọn Máy chủ. Dán địa chỉ bên dưới và bật đồng bộ để gửi các ngưỡng trong Zepp.</p>
+<input readonly id="address" aria-label="Địa chỉ máy chủ"><button class="alt" id="copy">Sao chép địa chỉ</button>
+</article>
+<details open><summary>Cách nhận thông báo</summary>
+<p>Cho phép thông báo của bot Telegram trên điện thoại và bật Telegram trong thông báo ứng dụng của Balance 3. Đồng hồ cần kết nối với điện thoại để nhận tin.</p>
+<p>Máy chủ kiểm tra mỗi 5 giây trong khung 09:00–11:30 và 13:00–15:00, thứ Hai đến thứ Sáu theo giờ Việt Nam. Chỉ dùng giá khớp và kiểm tra ngày giao dịch. Có thể bỏ lỡ biến động ngắn giữa hai lần lấy mẫu.</p>
+<p>Báo khi đạt ngưỡng, kể cả mẫu đầu tiên của ngày. Sau khi giá trở lại và chạm lại cùng ngưỡng, khoảng cách tối thiểu giữa hai lần báo là 5 phút.</p>
+</details>
+</main><script src="/client.js"></script></html>

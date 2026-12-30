@@ -4,15 +4,15 @@
 
 Mở ứng dụng để xem giờ, nhịp tim và giá cổ phiếu trên cùng một màn hình. Chọn một trong **10 cảnh rừng động** và tùy chỉnh **9 ô dữ liệu**. Jungle Stock đã tích hợp VNStock và có thể cài song song với ứng dụng VNStock riêng.
 
-![Mô phỏng mục Tổng danh mục và bảng điểm](beta-2.3.1/preview.png)
+![Menu VNStock và biểu đồ mini 60 phút](beta-2.4.0/preview.png)
 
 ## Cài đặt
 
-**[2.3.1 Beta](beta-2.3.1/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
+**[2.4.0 Beta](beta-2.4.0/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
 
 <img src="amazfit-balance-3.png" width="256" alt="Quét trong Zepp để cài Jungle Stock cho Balance 3">
 
-[Xem các thay đổi và hạn cài đặt của 2.3.1](beta-2.3.1/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.3.0](beta-2.3.0/) · [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
+[Xem các thay đổi và hạn cài đặt của 2.4.0](beta-2.4.0/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.3.1](beta-2.3.1/) · [Bản 2.3.0](beta-2.3.0/) · [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
 
 Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Quét**. [Cách bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Mở Jungle Stock từ danh sách ứng dụng trên đồng hồ. Danh mục và cấu hình của VNStock cũ được lưu riêng.
 
@@ -22,6 +22,7 @@ Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Qué
 | --- | --- |
 | Giữ hoặc chạm đúp một ô | Chọn **VNStock** ở góc trên trái trang 1 hoặc chọn dữ liệu khác |
 | Chọn **VNStock → Mã · Giá · %** | Chọn một mã từ danh sách hoặc bấm **+ Nhập mã**. Dòng cuối hiển thị % so với giá tham chiếu |
+| Chọn **VNStock → Biểu đồ mini · 60 phút** | Một mã với 12 khoảng 5 phút. Chạm để mở chi tiết |
 | Chọn **VNStock → Tổng danh mục** | Xem giá trị hiện tại, % lãi/lỗ và tiền lãi/lỗ của các cổ phiếu đang giữ |
 | Chạm ô tổng | Mở trang tổng vốn và thị giá. Vuốt lên để xem danh sách, điểm và đánh giá từng mã |
 | Chạm dòng Tổng hoặc 1D trong danh mục | Chọn lãi/lỗ theo vốn hoặc biến động theo giá tham chiếu cho ô ngoài mặt |
@@ -55,9 +56,9 @@ Trong cài đặt **Jungle Stock**, mỗi dòng hiển thị mã, số cổ phi�
 
 - **Lịch sử** lưu 300 mục gần nhất kể từ 2.3.0. Chọn từng mã để hoàn tác từ giao dịch mới nhất.
 - **Sao lưu** lưu một bản danh mục cục bộ trong Zepp. Kiểm tra thời điểm bản lưu trước khi khôi phục.
-- **••• → Cảnh báo** cho phép đặt ngưỡng trên và dưới bằng đồng/CP. Giá thực đầu tiên làm mốc. Đồng hồ rung khi giá đi qua ngưỡng trong lúc app đang nhận giá.
+- **••• → Cảnh báo** cho phép đặt ngưỡng trên và dưới bằng đồng/CP. Giá khớp chạm hoặc vượt ngưỡng sẽ kích hoạt cảnh báo. Xem [cách bật cảnh báo Telegram trên máy chủ riêng](beta-2.4.0/) để nhận tin khi đồng hồ tắt màn hình.
 
-[Ảnh mô phỏng Zepp và cảnh báo](beta-2.3.0/settings.png) · [Màn hình bán](beta-2.1.0/settings.png)
+[Ảnh mô phỏng Zepp và cảnh báo](beta-2.4.0/settings.png) · [Màn hình bán](beta-2.1.0/settings.png)
 
 ## Dữ liệu và pin
 
