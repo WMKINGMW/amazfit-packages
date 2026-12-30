@@ -10,7 +10,7 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 
 ## Cài đặt và cập nhật
 
-**Bản mới nhất · <!-- vnstock -->1.7.0 Beta<!-- /vnstock -->** · [Tải gói ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) · [Mở riêng mã QR](amazfit-balance-3.png)
+**Bản mới nhất · <!-- vnstock -->1.8.0 Beta<!-- /vnstock -->** · [Tải gói ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) · [Mở riêng mã QR](amazfit-balance-3.png)
 
 <p align="center">
   <img src="amazfit-balance-3.png" width="235" alt="Quét bằng Zepp để cài bản VNStock mới nhất cho Amazfit Balance 3">
