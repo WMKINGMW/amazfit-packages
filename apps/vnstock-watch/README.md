@@ -2,11 +2,13 @@
 
 Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong phiên và kiểm tra lãi lỗ danh mục ngay trên cổ tay. Bạn quản lý danh sách và giá vốn trong Zepp trên điện thoại.
 
-**Zepp OS Mini Program** · [Cài đặt](#cài-đặt-và-cập-nhật) · [Chỉnh độ sáng](#chỉnh-độ-sáng-bằng-hai-nút-bên-trái) · [Thiết lập danh mục](#thiết-lập-danh-mục) · [Xem 20 giao diện (PDF)](docs/giao-dien-1.4.0.pdf)
+**Zepp OS Mini Program** · [Cài đặt](#cài-đặt-và-cập-nhật) · [Chỉnh độ sáng](#chỉnh-độ-sáng-bằng-hai-nút-bên-trái) · [Thiết lập danh mục](#thiết-lập-danh-mục) · [Xem 20 giao diện (PDF)](beta-1.8.2/giao-dien-1.8.2.pdf)
 
 <p align="center">
-  <img src="docs/carbon-cam.png" width="680" alt="Giao diện Carbon cam với tổng giá trị danh mục, biểu đồ 20 phiên và màn hình chi tiết cổ phiếu FPT. Số liệu minh họa.">
+  <img src="beta-1.8.2/nhip-thi-truong.png" width="680" alt="Giao diện Nhịp thị trường với tổng giá trị danh mục, biểu đồ 20 phiên và màn hình chi tiết cổ phiếu FPT. Số liệu minh họa.">
 </p>
+
+**[Bản 1.8.2 Beta](beta-1.8.2/)** làm mịn ba vòng điểm ở mẫu 12 và 17. Khi cuộn bảng giá, bạn có thể xem mã và điểm ở bên trái, giá và biến động ở bên phải. Phần giữa mỗi dòng được chừa trống để tránh biểu tượng nổi che số.
 
 ## Cài đặt và cập nhật
 
@@ -33,7 +35,7 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 
 Ví dụ, chọn **5%** rồi thoát về mặt đồng hồ. Đồng hồ trở lại độ sáng và chế độ tự động trước đó. Mở lại VNStock, ứng dụng tự dùng **5%**. Bấm UP một lần sẽ lên **10%** và lưu ngay mức mới. Nếu trước đó xoay núm đã làm thay đổi mức lưu, hãy bấm nút trái để chọn lại độ sáng mong muốn.
 
-[Mã QR riêng và cách kiểm tra núm xoay trên bản 1.8.1](beta-1.8.1/)
+[Cách kiểm tra núm xoay](beta-1.8.1/#kiểm-tra-nhanh-trên-đồng-hồ) · [Tải bản 1.8.2](beta-1.8.2/)
 
 ## Tự giữ sáng từ bản 1.6.0
 
