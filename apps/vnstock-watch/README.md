@@ -25,15 +25,15 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 
 ## Chỉnh độ sáng bằng hai nút bên trái
 
-**VNStock 1.8.0 Beta nhớ độ sáng cho lần mở sau.** Bấm ngắn **nút trên bên trái (UP)** để tăng hoặc **nút dưới bên trái (DOWN)** để giảm. Ba mức mới 1%, 5% và 10% giúp xem bảng giá trong phòng tối. Dùng núm xoay hoặc vuốt để cuộn danh sách.
+**Bản 1.8.1 Beta sửa lỗi xoay núm làm thay đổi độ sáng.** Xoay núm hoặc vuốt để cuộn danh sách. Bấm ngắn **nút trên bên trái (UP)** để tăng sáng hoặc **nút dưới bên trái (DOWN)** để giảm sáng. Ứng dụng lưu mức vừa chọn cho lần mở sau.
 
 | Mức | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Độ sáng | **1%** | **5%** | **10%** | 20% | 40% | 60% | 80% | 100% |
 
-Ví dụ, chọn **5%** rồi thoát về mặt đồng hồ. Đồng hồ trở lại độ sáng và chế độ tự động trước đó. Mở lại VNStock, ứng dụng tự dùng **5%**. Bấm UP một lần sẽ lên **10%** và lưu ngay mức mới. Sau khi cập nhật từ 1.7.0, hãy chọn mức mong muốn một lần để lưu.
+Ví dụ, chọn **5%** rồi thoát về mặt đồng hồ. Đồng hồ trở lại độ sáng và chế độ tự động trước đó. Mở lại VNStock, ứng dụng tự dùng **5%**. Bấm UP một lần sẽ lên **10%** và lưu ngay mức mới. Nếu trước đó xoay núm đã làm thay đổi mức lưu, hãy bấm nút trái để chọn lại độ sáng mong muốn.
 
-[Hướng dẫn chi tiết, mã QR riêng và cách kiểm tra bản 1.8.0](beta-1.8.0/)
+[Mã QR riêng và cách kiểm tra núm xoay trên bản 1.8.1](beta-1.8.1/)
 
 ## Tự giữ sáng từ bản 1.6.0
 
