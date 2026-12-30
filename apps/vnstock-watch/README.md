@@ -2,7 +2,7 @@
 
 Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong phiên và kiểm tra lãi lỗ danh mục ngay trên cổ tay. Bạn quản lý danh sách và giá vốn trong Zepp trên điện thoại.
 
-**Zepp OS Mini Program** · [Cài đặt](#cài-đặt-và-cập-nhật) · [Thiết lập danh mục](#thiết-lập-danh-mục) · [Xem 20 giao diện (PDF)](docs/giao-dien-1.4.0.pdf)
+**Zepp OS Mini Program** · [Cài đặt](#cài-đặt-và-cập-nhật) · [Chỉnh độ sáng](#chỉnh-độ-sáng-bằng-hai-nút-bên-trái) · [Thiết lập danh mục](#thiết-lập-danh-mục) · [Xem 20 giao diện (PDF)](docs/giao-dien-1.4.0.pdf)
 
 <p align="center">
   <img src="docs/carbon-cam.png" width="680" alt="Giao diện Carbon cam với tổng giá trị danh mục, biểu đồ 20 phiên và màn hình chi tiết cổ phiếu FPT. Số liệu minh họa.">
@@ -22,6 +22,18 @@ Theo dõi tối đa **50 mã cổ phiếu Việt Nam**, xem biến động trong
 4. Khi đồng bộ xong, mở **VNStock** trong danh sách ứng dụng trên đồng hồ.
 
 **Khi có bản mới**, quét lại cùng mã QR và cài trực tiếp lên bản đang dùng để hạn chế mất dữ liệu. Mã này luôn trỏ tới gói mới nhất, kể cả bản Beta. Các mã trong thư mục từng phiên bản chỉ cài đúng phiên bản đó.
+
+## Chỉnh độ sáng bằng hai nút bên trái
+
+Từ bản **1.7.0 Beta**, bạn có thể đổi độ sáng ngay khi xem giá. Bấm ngắn **nút trên bên trái (UP)** để tăng hoặc **nút dưới bên trái (DOWN)** để giảm. Mỗi lần bấm chuyển một mức và hiện thông báo như **Độ sáng 3/5 · 60%**. Dùng núm xoay hoặc vuốt màn hình để cuộn danh sách.
+
+| Mức | 1/5 | 2/5 | 3/5 | 4/5 | 5/5 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Độ sáng | 20% | 40% | 60% | 80% | 100% |
+
+Ví dụ, từ 53%, bấm UP sẽ lên 60% và bấm DOWN sẽ về 40%. Mức đã chọn áp dụng cho cả bốn màn hình trong cùng phiên. Khi tạm dừng hoặc thoát, ứng dụng khôi phục độ sáng và chế độ tự động trước đó.
+
+[Hướng dẫn chi tiết, mã QR riêng và cách kiểm tra bản 1.7.0](beta-1.7.0/)
 
 ## Tự giữ sáng từ bản 1.6.0
 
