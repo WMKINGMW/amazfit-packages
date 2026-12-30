@@ -4,7 +4,7 @@
 
 | Ứng dụng | Dùng khi muốn | Cài đặt |
 | --- | --- | --- |
-| **[Jungle Stock](jungle-stock/)** | Xem giờ, nhịp tim, giá từng mã và lãi/lỗ danh mục trên 10 cảnh rừng | [QR](jungle-stock/amazfit-balance-3.png) · [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip) |
+| **[Jungle Stock](jungle-stock/)** | Xem giờ, nhịp tim liên tục, pin còn bao nhiêu ngày và lãi/lỗ danh mục trên 10 cảnh rừng | [QR](jungle-stock/amazfit-balance-3.png) · [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip) |
 | **[VNStock](vnstock-watch/)** | Theo dõi tối đa 50 mã và quản lý giá vốn, lãi lỗ trong Zepp | [QR](vnstock-watch/amazfit-balance-3.png) · [ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/vnstock-watch/amazfit-balance-3.zip) |
 
 Jungle Stock có sẵn bảng giá VNStock. Hai ứng dụng lưu danh mục riêng và có thể cài cùng lúc.
