@@ -8,11 +8,11 @@ Mở ứng dụng để xem giờ, nhịp tim và giá cổ phiếu trên cùng 
 
 ## Cài đặt
 
-**[2.4.1 Beta](beta-2.4.1/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
+**[2.4.7 Beta](beta-2.4.7/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
 
 <img src="amazfit-balance-3.png" width="256" alt="Quét trong Zepp để cài Jungle Stock cho Balance 3">
 
-[Xem các thay đổi và hạn cài đặt của 2.4.1](beta-2.4.1/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.4.0](beta-2.4.0/) · [Bản 2.3.1](beta-2.3.1/) · [Bản 2.3.0](beta-2.3.0/) · [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
+[Xem các thay đổi của 2.4.7](beta-2.4.7/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.4.6](beta-2.4.6/) · [Bản 2.4.5](beta-2.4.5/) · [Bản 2.4.4](beta-2.4.4/) · [Bản 2.4.3](beta-2.4.3/) · [Bản 2.4.2](beta-2.4.2/) · [Bản 2.4.1](beta-2.4.1/) · [Bản 2.4.0](beta-2.4.0/) · [Bản 2.3.1](beta-2.3.1/) · [Bản 2.3.0](beta-2.3.0/) · [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
 
 Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Quét**. [Cách bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Mở Jungle Stock từ danh sách ứng dụng trên đồng hồ. Danh mục và cấu hình của VNStock cũ được lưu riêng.
 
@@ -20,10 +20,13 @@ Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Qué
 
 | Thao tác | Kết quả |
 | --- | --- |
-| Giữ hoặc chạm đúp một ô | Chọn **VNStock** ở góc trên trái trang 1 hoặc chọn dữ liệu khác |
+| Giữ hoặc chạm đúp một ô | Mở chọn dữ liệu (rung nhẹ khi giữ). Có nút **Đổi mã** nhanh và nút **La bàn** ngay đầu trang |
+| Giữ phần Giờ hoặc giữ pin → **Sửa ô Data** | Chọn nhanh 1 trong 9 ô cần sửa ngay cả khi cả 9 ô đều là cổ phiếu (nhãn rõ `VCB 5m`, `VCB TC`, `VN-IDX`, `La bàn`) |
 | Chọn **VNStock → Mã · Giá · %** | Chọn một mã từ danh sách hoặc bấm **+ Nhập mã**. Dòng cuối hiển thị % so với giá tham chiếu |
-| Chọn **VNStock → Biểu đồ mini · 60 phút** | Một mã với 12 khoảng 5 phút. Chạm để mở chi tiết |
+| Chọn **VNStock → Biểu đồ mini** | Một mã với 12 nến theo khung **1m / 5m / 1h / 1D** (DNSE + VNDirect dự phòng). Chạm để mở chi tiết |
+| Chọn **VNStock → Chỉ số TT** | Hiển thị trực tiếp **VN-INDEX**, **VN30**, **HNX** hoặc **UPCOM** ngay ngoài mặt đồng hồ |
 | Chọn **VNStock → Tổng danh mục** | Xem giá trị hiện tại, % lãi/lỗ và tiền lãi/lỗ của các cổ phiếu đang giữ |
+| Chọn **La bàn** ở đầu trang sửa ô | Hiển thị hướng và độ (`45° ĐB · Đông Bắc`), tự dừng cảm biến khi tắt màn hình để tiết kiệm pin |
 | Chạm ô tổng | Mở trang tổng vốn và thị giá. Vuốt lên để xem danh sách, điểm và đánh giá từng mã |
 | Chạm dòng Tổng hoặc 1D trong danh mục | Chọn lãi/lỗ theo vốn hoặc biến động theo giá tham chiếu cho ô ngoài mặt |
 | Chạm nhanh ba lần vào ô tổng | Ẩn hoặc hiện tiền trên đồng hồ, vẫn thấy phần trăm |
@@ -33,8 +36,8 @@ Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Qué
 | Chạm phần giây bên phải | Mở bảng giá VNStock với 20 giao diện |
 | Chạm đúp dấu hai chấm | Đổi cảnh. Mỗi cảnh nhớ chín ô riêng sau lần đầu sao chép bố cục |
 | Từ trang 1, bấm mũi tên trái | Chọn **Heart → Pulse 60M**. Chạm biểu đồ để xem 12 giờ |
-| Giữ biểu tượng pin bên trái | Chọn thời gian sáng màn hình hoặc cách đo nhịp tim |
-| Bấm phím lên hoặc xuống | Điều chỉnh và lưu độ sáng |
+| Giữ biểu tượng pin bên trái | Chọn **Luôn sáng / 15 giây**, **Nhịp tim**, **Độ sáng Tự động** hoặc **Sửa ô Data** |
+| Bấm phím lên hoặc xuống | Điều chỉnh và lưu độ sáng (10 mức gồm 70% và 90%) |
 
 Khi chỉnh ô, chế độ 15 giây tạm chuyển thành 60 giây sau mỗi lần chạm. Chọn xong hoặc hủy sẽ trở về chế độ đã đặt. Nếu màn hình tắt trong lúc chọn mã, có thể tiếp tục ở menu cũ khi Zepp OS vẫn giữ trang.
 
