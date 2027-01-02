@@ -8,11 +8,11 @@ Mở ứng dụng để xem giờ, nhịp tim và giá cổ phiếu trên cùng 
 
 ## Cài đặt
 
-**[2.4.7 Beta](beta-2.4.7/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
+**[2.4.8 Beta](beta-2.4.8/)** · [Mở QR](amazfit-balance-3.png) · [Tải ZIP](https://raw.githubusercontent.com/WMKINGMW/amazfit-packages/main/apps/jungle-stock/amazfit-balance-3.zip)
 
 <img src="amazfit-balance-3.png" width="256" alt="Quét trong Zepp để cài Jungle Stock cho Balance 3">
 
-[Xem các thay đổi của 2.4.7](beta-2.4.7/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.4.6](beta-2.4.6/) · [Bản 2.4.5](beta-2.4.5/) · [Bản 2.4.4](beta-2.4.4/) · [Bản 2.4.3](beta-2.4.3/) · [Bản 2.4.2](beta-2.4.2/) · [Bản 2.4.1](beta-2.4.1/) · [Bản 2.4.0](beta-2.4.0/) · [Bản 2.3.1](beta-2.3.1/) · [Bản 2.3.0](beta-2.3.0/) · [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
+[Xem các thay đổi của 2.4.8](beta-2.4.8/). Cập nhật trực tiếp trên bản đang dùng để giữ cấu hình. [Bản 2.4.7](beta-2.4.7/) · [Bản 2.4.6](beta-2.4.6/) · [Bản 2.4.5](beta-2.4.5/) · [Bản 2.4.4](beta-2.4.4/) · [Bản 2.4.3](beta-2.4.3/) · [Bản 2.4.2](beta-2.4.2/) · [Bản 2.4.1](beta-2.4.1/) · [Bản 2.4.0](beta-2.4.0/) · [Bản 2.3.1](beta-2.3.1/) · [Bản 2.3.0](beta-2.3.0/) · [Bản 2.2.0](beta-2.2.0/) · [Bản 2.1.0](beta-2.1.0/) · [Bản 2.0.0](beta-2.0.0/)
 
 Trong Zepp, chọn **Balance 3 → Chế độ nhà phát triển → + → Quét**. [Cách bật chế độ nhà phát triển](https://docs.zepp.com/docs/guides/tools/zepp-app/). Mở Jungle Stock từ danh sách ứng dụng trên đồng hồ. Danh mục và cấu hình của VNStock cũ được lưu riêng.
 
@@ -48,7 +48,7 @@ Giữ biểu tượng pin để chọn **Liên tục** hoặc **Tiết kiệm**.
 - **Liên tục** là mặc định. Nếu đang xem ô BPM, Last HR hoặc biểu đồ tim, số BPM thay đổi khi cảm biến trả mẫu mới. Pulse 60M cập nhật điểm cuối trong phút hiện tại. Màn hình tắt, mở menu hay rời mặt sẽ dừng đo liên tục.
 - **Tiết kiệm** dùng số đo do hệ thống cung cấp. BPM màu nhạt là số đo gần nhất từ hệ thống. Nếu chưa có số đo, ô hiện `--`. Cấp quyền đọc nhịp tim cho Jungle Stock.
 - **Days** nằm ngay dưới % pin. Ví dụ, nếu pin từ 62% xuống 60% trong 2 giờ thì ước tính còn 2,5 ngày ở mức tiêu thụ đó. Lúc đầu, ô hiện `-- Days` cho tới khi ghi nhận giảm ít nhất 2 điểm phần trăm trong tối thiểu 10 phút. Nếu bắt đầu từ 100%, app lấy mốc từ lần giảm đầu tiên để loại thời gian cắm sạc.
-- Ước tính dựa vào các lần đổi % pin gần đây của cả đồng hồ, gồm thời gian ngủ giữa các lần xem. App lưu mốc trên đồng hồ, tính lại khi thấy pin tăng hoặc không có mốc mới quá 24 giờ. Khi đổi độ sáng hoặc cách đo tim, cần thêm thời gian để con số phản ánh mức tiêu thụ mới.
+- Ước tính dựa vào các lần đổi % pin trong cửa sổ tối đa 24 giờ gần nhất của cả đồng hồ, gồm cả thời gian ngủ qua đêm lẫn lúc xem ban ngày. App lưu mốc trên đồng hồ, tính lại khi thấy pin tăng hoặc không có mốc mới quá 24 giờ. Khi đổi độ sáng hoặc cách đo tim, cần thêm thời gian để con số phản ánh mức tiêu thụ mới.
 
 ## Mua và bán trong Zepp
 
